@@ -1,3 +1,15 @@
+# concept24/cart
+
+Maintained fork of [darryldecode/cart](https://github.com/darryldecode/laravelshoppingcart) 4.2.6, for Laravel 12 and 13. The source code is unchanged and keeps the `Darryldecode\Cart` namespace, so carts already saved (serialized objects) stay readable. The package replaces `darryldecode/cart`; the two cannot be installed together.
+
+```
+composer require concept24/cart
+```
+
+Original author: Darryl Fernandez. License: MIT. The original documentation follows.
+
+---
+
 # Laravel 5 & 6 , 7 & 9 Shopping Cart
 [![Build Status](https://travis-ci.org/darryldecode/laravelshoppingcart.svg?branch=master)](https://travis-ci.org/darryldecode/laravelshoppingcart)
 [![Total Downloads](https://poser.pugx.org/darryldecode/cart/d/total.svg)](https://packagist.org/packages/darryldecode/cart)
